@@ -1,0 +1,1 @@
+lancamento_de_dado
